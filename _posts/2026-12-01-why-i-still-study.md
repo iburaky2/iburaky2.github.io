@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Why I still study in the age of AI"
+title: "Why I Still Study in the Age of AI"
 date: 2026-12-01
 ---
 
