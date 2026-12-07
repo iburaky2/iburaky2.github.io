@@ -510,4 +510,4 @@ for universities and tinkerers. Maybe one of the readers could run off with
 that business idea.
 
 Thank you for reading this far. If you have any feedback or suggestions,
-please contact me via email or on LinkedIn.
+please contact me via email.
